@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neo Axis privacy policy</title>
+<style>
+/* VOICE: formal, calm, clinical memo; every fact, nothing decorative.
+   IDEA: a well-set hospital policy document.
+   PICTURE: a "what leaves the phone" panel: two columns, kept on phone vs saved to account.
+   COLOUR and TYPE: white/ink, one hospital red accent; Source Serif 4 titles, Inter body.
+   LAYOUT: single column 760px, section links row, tables stack on phones. */
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Inter:wght@400;600&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#e9eef0);--mute:light-dark(#4a5560,#a9b6bd);--rule:light-dark(#d9dfe3,#2a3a43);--red:light-dark(#b5121b,#ff6b6b);--panel:light-dark(#eef3f5,#17252c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,16px) 64px}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,44px);margin:0 0 8px}
+h2{font-size:24px;margin:44px 0 10px;padding-top:14px;border-top:1px solid var(--rule)}
+p,li{max-width:68ch}
+.meta{color:var(--mute);font-size:14px;margin:0 0 20px}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:13px;padding:3px 10px;border-radius:3px;margin-bottom:14px}
+.scroll{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:14px;margin:18px 0 8px}
+.scroll a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+a{color:var(--red)}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:24px 0}
+.box{background:var(--panel);border-radius:6px;padding:16px 18px}
+.box h3{margin:0 0 6px;font-size:16px}
+.box ul{margin:0;padding-left:18px;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}
+th,td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
+th{font-weight:600}
+.note{color:var(--mute);font-size:14px}
+html{scroll-padding-top:24px}
+@media(max-width:600px){.split{grid-template-columns:minmax(0,1fr)}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:600;white-space:normal}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<span class="tab">Neo Axis</span>
+<h1>Privacy policy</h1>
+<p class="meta">Effective 13 December 2026 · Applies to the Neo Axis Android app (com.habib.neoaxis) and its accounts server</p>
+
+<p>Neo Axis is a neonatal clinical reference and decision-support app for healthcare professionals, made by Dr Mohamed Habib (Habib Research Lab, Winnipeg, Manitoba, Canada). This page says what the app collects, why, where it is kept, for how long, and how to delete it.</p>
+<p><strong>No patient information leaves your phone.</strong> Neo Axis keeps no patient list and asks for no names or MRNs. The baby details you enter, calculator inputs and round sheets stay on the phone and are cleared after 30 minutes without use.</p>
+
+<nav class="scroll" aria-label="Sections"><a href="#collect">What we collect</a><a href="#use">How it is used</a><a href="#where">Where it is kept</a><a href="#keep">How long</a><a href="#delete">Delete your account</a><a href="#rights">Your choices</a><a href="#contact">Contact</a></nav>
+
+<div class="split" aria-label="Summary">
+  <div class="box"><h3>Stays on your phone only</h3><ul><li>Baby details you enter (no names or MRNs)</li><li>Calculator inputs and results</li><li>Round sheets and handover notes</li><li>Fingerprint sign-in (Android handles it)</li><li>Reminders</li><li>Searches</li></ul></div>
+  <div class="box"><h3>Saved to your account</h3><ul><li>Your sign-up details</li><li>Favourites, study progress, quiz scores</li><li>Your schedule, shifts, calendar events</li><li>Pay tracker entries, if you use it</li><li>Procedure log and research checklist</li><li>Messages you send to the admin</li></ul></div>
+</div>
+
+<h2 id="collect">What we collect</h2>
+<table class="stack">
+<thead><tr><th>Data</th><th>When</th><th>Required?</th></tr></thead>
+<tbody>
+<tr><td>Name, email address, password (stored only as a salted hash)</td><td>Sign-up</td><td>Yes</td></tr>
+<tr><td>Mobile number, country, role in neonatology, date of birth, gender</td><td>Sign-up</td><td>Yes</td></tr>
+<tr><td>Workplace (hospital)</td><td>Sign-up or My account</td><td>No</td></tr>
+<tr><td>Google account name and email, if you choose Sign in with Google</td><td>Sign-in</td><td>No</td></tr>
+<tr><td>Your saved settings: favourites, study cards and scores, schedule and shifts, calendar events, pay tracker, procedure log, research checklist</td><td>While signed in</td><td>Only if you use those features</td></tr>
+<tr><td>Messages and ratings you send to the admin</td><td>When you send them</td><td>No</td></tr>
+<tr><td>Time in the app: how many minutes a day the app is open on screen and in use (one total per day; not which pages, and never patient details)</td><td>While signed in</td><td>Yes, while signed in</td></tr>
+<tr><td>Sign-in records (a random token per phone, time of last use) and sign-in attempt counts</td><td>Sign-in</td><td>Yes, for security</td></tr>
+<tr><td>App error reports: when the app itself hits a code error, the error message, the screen it happened on and the app version (email addresses are removed; no name, account or patient details)</td><td>Only when an error happens</td><td>Yes</td></tr>
+</tbody>
+</table>
+<p>Neo Axis has no ads, no third-party analytics, no third-party crash-reporting service and no advertising ID. Time in the app and error reports are collected by Neo Axis itself and kept only on its own accounts server. It does not ask for your location, contacts, photos, camera, microphone, files or device calendar.</p>
+
+<h2 id="use">How it is used</h2>
+<ul>
+<li>To create and protect your account, and to email you sign-up and password-reset codes.</li>
+<li>To open the features and guideline packs your access code allows.</li>
+<li>To keep your saved settings the same on each phone you sign in on.</li>
+<li>To answer messages you send to the admin.</li>
+<li>To see how much the app is used (time in the app per member and in total), so the admin can tell which groups use it and improve it. Only the admin and moderators see it.</li>
+<li>To find and fix errors in the app (error reports).</li>
+<li>To send you messages from the admin inside the app, and, for admins and moderators who turn on two-step sign-in, a sign-in code by email.</li>
+<li>To limit repeated sign-in attempts and stop misuse.</li>
+</ul>
+<p>We do not sell your data, use it for advertising, or share it with anyone else. It is not used to make decisions about you.</p>
+
+<h2 id="where">Where it is kept</h2>
+<table class="stack">
+<thead><tr><th>Service</th><th>What for</th><th>Location</th></tr></thead>
+<tbody>
+<tr><td>Supabase (database and server)</td><td>Accounts, saved settings, messages</td><td>United States (US East)</td></tr>
+<tr><td>Google (Apps Script, Gmail, Drive)</td><td>Emailed codes, older app versions' accounts server, nightly backup in the admin's Google Drive</td><td>Google data centres</td></tr>
+<tr><td>Google Sign-In</td><td>Only if you choose it</td><td>Google</td></tr>
+</tbody>
+</table>
+<p>These providers process data only to run Neo Axis. All traffic between the app and these services is encrypted (HTTPS). On the phone, app data is private to Neo Axis and is not included in Android cloud backups.</p>
+
+<h2 id="keep">How long it is kept</h2>
+<table class="stack">
+<thead><tr><th>Data</th><th>Kept for</th></tr></thead>
+<tbody>
+<tr><td>Account, saved settings and time in the app</td><td>Until the account is deleted</td></tr>
+<tr><td>Sign-ins on a phone</td><td>End after 30 days unused, 180 days at most</td></tr>
+<tr><td>Sign-in attempt counts</td><td>48 hours</td></tr>
+<tr><td>Server and app error logs (no personal details)</td><td>90 days</td></tr>
+<tr><td>Messages to the admin</td><td>2 years</td></tr>
+<tr><td>Nightly backup copies</td><td>14 days</td></tr>
+</tbody>
+</table>
+
+<h2 id="delete">Delete your account</h2>
+<p>You can delete your account and the data saved to it at any time.</p>
+<ol>
+<li><strong>In the app</strong>: My account › Delete my account (from version 0.36).</li>
+<li><strong>By email</strong>: write to <a href="mailto:habibresearchagent@gmail.com?subject=Delete%20my%20Neo%20Axis%20account">habibresearchagent@gmail.com</a> (habibresearchagent@gmail.com) from the email address of your account, with the subject "Delete my Neo Axis account".</li>
+</ol>
+<p>Deletion removes your account details, saved settings, sign-ins and messages within 30 days. Backup copies containing them expire within 14 days after that. A topic review you signed as a clinical reviewer is kept with your name, as a clinical governance record. Data on your phone is removed when you sign out and clear My data, or uninstall the app.</p>
+
+<h2 id="rights">Your choices</h2>
+<ul>
+<li>See and correct your details in My account.</li>
+<li>Clear your saved settings on the phone in My data.</li>
+<li>Ask for a copy of the data held about you, or its correction or deletion, by email (below).</li>
+</ul>
+<p>Neo Axis is meant for healthcare professionals aged 18 and over, and is not designed for children.</p>
+
+<h2 id="contact">Contact</h2>
+<p>Dr Mohamed Habib, Habib Research Lab, Winnipeg, Manitoba, Canada · <a href="mailto:habibresearchagent@gmail.com">habibresearchagent@gmail.com</a> (habibresearchagent@gmail.com)</p>
+<p class="note">If this policy changes, the new version is posted here with a new effective date.</p>
+</main>
+</body>
+</html>
