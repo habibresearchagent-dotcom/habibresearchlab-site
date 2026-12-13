@@ -1,0 +1,88 @@
+/* Habib Research Lab brand layer (December 2026).
+   Loaded after each page's own styles. Tokens, type and shared chrome for every page;
+   product pages keep their own accent colours. Guide: docs/brand-guide.md. */
+
+:root{
+  /* Lab colours */
+  --hrl-red:#C62828;        /* the trace: mark, calls to action, focus, footer rule */
+  --hrl-red-deep:#8E1414;   /* hover and pressed; red text on red-soft */
+  --hrl-red-light:#FF8A80;  /* red on dark backgrounds */
+  --hrl-red-soft:#FBE9E7;   /* tinted fills */
+  --hrl-ink:#15201D;        /* deep neutral: text on light, dark surfaces */
+  --hrl-paper:#F3F6F5;      /* light background */
+  --hrl-slate:#4A5854;      /* secondary text on light */
+  --hrl-mist:#D8DEDC;       /* lines on light */
+  --hrl-frost:#EEF3F1;      /* text on dark */
+  --hrl-haze:#A9B8B4;       /* secondary text on dark */
+  /* Type */
+  --hrl-serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --hrl-sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+
+/* ---------- every page ---------- */
+body.hrl{font-family:var(--hrl-sans)}
+body.hrl h1,body.hrl h2{font-family:var(--hrl-serif);font-weight:600;letter-spacing:-.012em}
+body.hrl h1{line-height:1.06}
+body.hrl h2{line-height:1.14}
+body.hrl :focus-visible{outline:3px solid var(--hrl-red);outline-offset:3px;border-radius:6px}
+body.hrl footer{border-top:3px solid var(--hrl-red)}
+.hrl-lockup{display:inline-flex;align-items:center;gap:11px;font-family:var(--hrl-serif);font-weight:600;font-size:1.16rem;letter-spacing:-.005em;line-height:1}
+.hrl-lockup svg{width:34px;height:34px;flex:none;display:block}
+@media(max-width:480px){
+  .hrl-lockup{font-size:1rem;gap:9px}
+  .hrl-lockup svg{width:30px;height:30px}
+  body.hrl-home nav .wrap{gap:12px}
+  body.hrl-home nav .cta{padding:9px 14px;font-size:.84rem;white-space:nowrap}
+}
+
+/* ---------- product pages (Neo Axis, NutriAxis, Logger): dark, with their own accent ---------- */
+body.hrl-product :focus-visible{outline-color:var(--hrl-red-light)}
+body.hrl-product .brand{font-family:var(--hrl-sans)}
+
+/* ---------- home page ---------- */
+body.hrl-home{
+  --ink:var(--hrl-ink);--mut:var(--hrl-slate);--line:var(--hrl-mist);
+  --primary:var(--hrl-red);--primary-hover:var(--hrl-red-deep);--primary-fg:#fff;--ring:rgba(198,40,40,.18);
+  --hdr:var(--hrl-ink);
+}
+@media(prefers-color-scheme:dark){
+  body.hrl-home{
+    --ink:#E6EEEC;--mut:#A3B1AE;--line:#33403E;
+    --primary:var(--hrl-red-light);--primary-hover:#FFB3AB;--primary-fg:#2B0906;--ring:rgba(255,138,128,.22);
+    --hdr:#0C1311;
+  }
+}
+/* headline words are no longer singled out: the trace is the accent */
+body.hrl-home .grad{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:inherit}
+/* labels in sentence case */
+body.hrl-home .eyebrow{text-transform:none;letter-spacing:.01em;font-size:.95rem;font-weight:600;color:var(--primary)}
+body.hrl-home .card .kind,body.hrl-home .step .when{text-transform:none;letter-spacing:.01em;font-size:.84rem}
+/* nav and hero: lab ink with the red trace */
+body.hrl-home nav.solid{background:rgba(21,32,29,.95)}
+body.hrl-home .hero{background:linear-gradient(135deg,#0D1513 0%,var(--hrl-ink) 58%,#2A1715 100%)}
+body.hrl-home .b1{background:#2F4A43;opacity:.38}
+body.hrl-home .b3{background:#1E2D29;opacity:.45}
+body.hrl-home .slogan i{background:var(--hrl-haze);box-shadow:none}
+body.hrl-home .slogan i.red{background:var(--hrl-red-light)}
+body.hrl-home .slogan i.white{background:var(--hrl-frost)}
+/* actions */
+body.hrl-home .cta{background:var(--hrl-red);color:#fff;box-shadow:0 8px 22px rgba(198,40,40,.26)}
+body.hrl-home .cta:hover{background:var(--hrl-red-deep);box-shadow:0 12px 28px rgba(142,20,20,.3)}
+body.hrl-home .ghost:hover{border-color:#fff;color:#fff}
+body.hrl-home .light .ghost:hover{border-color:var(--primary);color:var(--primary)}
+/* lab accents that were green */
+body.hrl-home .chip{background:var(--hrl-red-soft);color:var(--hrl-red-deep)}
+body.hrl-home .quote{border-left-color:var(--hrl-red);background:linear-gradient(90deg,var(--hrl-red-soft),transparent)}
+body.hrl-home .portrait .tag{border-left-color:var(--hrl-red)}
+body.hrl-home .stat b{font-family:var(--hrl-serif);font-weight:600;letter-spacing:-.01em}
+@media(prefers-color-scheme:dark){
+  body.hrl-home .chip{background:#3A1A18;color:var(--hrl-red-light)}
+  body.hrl-home .quote{background:linear-gradient(90deg,#3A1A18,transparent)}
+}
+
+/* ---------- privacy and terms ---------- */
+body.hrl-doc{
+  --red:light-dark(#C62828,#FF8A80);--ink:light-dark(#15201D,#EEF3F1);--mute:light-dark(#4A5854,#A9B8B4);
+  --rule:light-dark(#D8DEDC,#2A3A43);--bg:light-dark(#FFFFFF,#121B19);
+}
+body.hrl-doc .tab{background:var(--hrl-red);border-radius:4px}
