@@ -189,7 +189,7 @@ body.hrl-home .portrait .tag span{display:block}
 body.hrl-home .portrait .tag .hrl-roles{color:#dfe7e4;font-size:.84rem;margin-top:2px}
 .hrl-legal{margin-top:56px;padding:34px;border-radius:22px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
 .hrl-legal h3{font:600 1.35rem/1.2 var(--hrl-serif);margin:0 0 20px}
-.hrl-legal dl{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:0;border-top:1px solid var(--line)}
+.hrl-legal dl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:0;border-top:1px solid var(--line)}
 @media(max-width:860px){.hrl-legal dl{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.hrl-legal dl{grid-template-columns:1fr}.hrl-legal{padding:24px}}
 .hrl-fact{padding:16px 18px 16px 0;border-bottom:1px solid var(--line)}
