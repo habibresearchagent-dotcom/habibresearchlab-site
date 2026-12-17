@@ -200,3 +200,29 @@ body.hrl-home .portrait .tag .hrl-roles{color:#dfe7e4;font-size:.84rem;margin-to
 
 /* ---------- home: contact ---------- */
 body.hrl-home #contact .hrl-sh{margin-bottom:28px}
+
+/* ---------- 17 Dec 2026: name and tagline in the header ---------- */
+body.hrl-home .wrap{max-width:1240px}
+.hrl-lockup-stack{align-items:center}
+.hrl-lockup-text{display:flex;flex-direction:column;gap:4px;min-width:0}
+.hrl-lockup-name{font:600 1.16rem/1.05 var(--hrl-serif);letter-spacing:-.005em;color:#fff}
+.hrl-lockup-tag{font:500 .72rem/1.35 var(--hrl-sans);color:var(--hrl-haze);letter-spacing:.01em}
+.hrl-lockup-tag .ti{white-space:nowrap}
+.hrl-lockup-tag .sep{color:var(--hrl-red-light);margin:0 .3em}
+body.hrl-home .links{gap:22px;font-size:.9rem}
+@media(max-width:1240px){
+  body.hrl-home .links{display:none}
+  body.hrl-home .hrl-menu{display:inline-flex}
+  body.hrl-home nav.open{background:rgba(21,32,29,.98)}
+  body.hrl-home nav.open .links{display:flex;flex-direction:column;gap:0;position:absolute;top:72px;left:0;right:0;background:rgba(21,32,29,.98);padding:6px 24px 22px;border-bottom:1px solid rgba(255,255,255,.1)}
+  body.hrl-home nav.open .links a{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:1.02rem;color:var(--hrl-frost)}
+  body.hrl-home nav.open .links a[aria-current]:after{display:none}
+}
+@media(max-width:560px){
+  .hrl-lockup-stack svg{width:32px;height:32px}
+  .hrl-lockup-stack{gap:10px}
+  .hrl-lockup-name{font-size:1rem}
+  .hrl-lockup-tag{font-size:.64rem;line-height:1.3}
+  body.hrl-home .hrl-menu{font-size:0;gap:0;padding:12px;flex:none}
+  body.hrl-home nav .wrap{gap:12px}
+}
