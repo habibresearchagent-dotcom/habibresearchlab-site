@@ -2,6 +2,17 @@
 
 December 2026. This guide covers habibresearchlab.org. Neo Axis, NutriAxis and Habib Research Logger can follow it as well. The site applies it through `brand.css`, which every page loads after its own styles.
 
+## Identity (approved December 2026)
+
+- **Name:** Habib Research Lab
+- **Tagline:** Software Development • Scientific Research • Digital Innovation
+- **Description:** Habib Research Lab is a Canadian software development and scientific research business dedicated to creating innovative digital solutions across healthcare, education, research and everyday technology.
+- **Footer on every page:** name, tagline, "© [year] Habib Research Lab. All rights reserved." (the year is set by a one-line script, 2026 as fallback), and "Registered in Manitoba, Canada | Registry No. 10289486".
+
+Use this wording exactly. Don't describe the lab as incorporated, approved by a regulator, affiliated with an institution or a verified developer.
+
+**Adding an app.** Add a card to the home page grid (`#pgrid`) with a `data-k` category. An existing category (`clinical`, `education`, `research`) joins its filter; a new one, such as `productivity` for an everyday app, gets its own filter button automatically. Neo Axis and NutriAxis stay first, under "Flagship products". Mark anything not yet available as coming soon or planned.
+
 ## The idea
 
 One red trace on calm clinical neutrals. The mark is a single pulse beat, taken from the ECG line that already ran across the site's home page. Red is kept for the trace and for things you act on. Everything else stays quiet: deep ink, light paper, grey text.
