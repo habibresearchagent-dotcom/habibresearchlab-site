@@ -213,7 +213,7 @@ body.hrl-home .wrap{max-width:1240px}
 .hrl-lockup-tag .sep{color:var(--hrl-red-light);margin:0 .3em}
 body.hrl-home .links{gap:22px;font-size:.9rem}
 body.hrl-home .links a{white-space:nowrap}
-@media(max-width:1100px){
+@media(max-width:1240px){
   body.hrl-home .links{display:none}
   body.hrl-home .hrl-menu{display:inline-flex}
   body.hrl-home nav.open{background:rgba(21,32,29,.98)}
