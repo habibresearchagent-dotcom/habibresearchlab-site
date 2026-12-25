@@ -229,3 +229,15 @@ body.hrl-home .links a{white-space:nowrap}
   body.hrl-home .hrl-menu{font-size:0;gap:0;padding:12px;flex:none}
   body.hrl-home nav .wrap{gap:12px}
 }
+
+/* Lab logo (Dec 25): the artwork is on white, so it sits on a white plate everywhere */
+.hrl-logo-plate{display:inline-flex;align-items:center;flex:none;background:#fefefe;border-radius:10px;padding:5px 10px;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 6px 18px rgba(0,0,0,.22)}
+.hrl-logo-plate img{display:block;height:34px;width:auto}
+.hrl-lockup-stack .hrl-logo-plate img{height:42px}
+footer.hrl-footer .hrl-logo-plate img{height:44px}
+.hrl-docbar .hrl-logo-plate img{height:32px}
+@media(max-width:720px){.hrl-lockup-stack .hrl-logo-plate img{height:34px}.hrl-logo-plate{padding:4px 8px;border-radius:9px}}
+@media(max-width:420px){.hrl-lockup-stack .hrl-lockup-tag{display:none}}
+/* Intro video in About Us: muted, plays once when seen; reduced motion shows the still */
+.hrl-intro{margin:6px auto 44px;max-width:640px;padding:0;background:#fefefe;border-radius:22px;overflow:hidden;border:1px solid var(--line,rgba(0,0,0,.08));box-shadow:var(--shadow,0 10px 30px rgba(0,0,0,.12))}
+.hrl-intro video,.hrl-intro img{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#fefefe}
