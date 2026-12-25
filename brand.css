@@ -241,3 +241,211 @@ footer.hrl-footer .hrl-logo-plate img{height:44px}
 /* Intro video in About Us: muted, plays once when seen; reduced motion shows the still */
 .hrl-intro{margin:6px auto 44px;max-width:640px;padding:0;background:#fefefe;border-radius:22px;overflow:hidden;border:1px solid var(--line,rgba(0,0,0,.08));box-shadow:var(--shadow,0 10px 30px rgba(0,0,0,.12))}
 .hrl-intro video,.hrl-intro img{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#fefefe}
+
+/* =====================================================================
+   Logo theme (25 Dec 2026): built around the Habib Research Lab logo -
+   a bold black H, a red open book, "RESEARCH LAB" in green, on white.
+   Light grounds wherever the logo sits (no plate needed); black, red and
+   green from the logo; heavy, clean sans headings. Dark mode keeps the
+   logo on its white plate. This layer changes colour, type and surfaces
+   only: no wording.
+   ===================================================================== */
+:root{
+  --lg-black:#0A0A0A; --lg-ink:#0A0A0A; --lg-ink-2:#4A4A4A; --lg-ink-3:#5A5A5A;
+  --lg-red:#C8101A; --lg-red-deep:#9E0B12; --lg-red-tint:#FBE8E9;
+  --lg-green:#0B6B1E; --lg-green-tint:#E8F2EA;
+  --lg-paper:#FFFFFF; --lg-paper-2:#F5F5F4; --lg-line:#E3E3E1; --lg-line-2:#D4D4D1;
+  --lg-radius:14px;
+  --lg-shadow:0 1px 2px rgba(10,10,10,.06),0 8px 24px -12px rgba(10,10,10,.18);
+  --lg-head:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --lg-ink:#F2F2F2; --lg-ink-2:#B4B4B4; --lg-ink-3:#B4B4B4;
+    --lg-red:#FF6B70; --lg-red-deep:#FF8F93; --lg-red-tint:#3A1518;
+    --lg-green:#5FCB7A; --lg-green-tint:#14301B;
+    --lg-paper:#0E0F0F; --lg-paper-2:#151717; --lg-line:#2A2D2D; --lg-line-2:#363A3A;
+    --lg-shadow:0 1px 2px rgba(0,0,0,.5),0 10px 30px -12px rgba(0,0,0,.6);
+  }
+}
+
+/* ---------- type: heavy, clean sans like the logo's lettering ---------- */
+body.hrl h1,body.hrl h2,body.hrl-home h3.title,.hrl-legal h3,body.hrl-home .stat b,body.hrl-doc h1,body.hrl-doc h2{
+  font-family:var(--lg-head)!important;font-weight:800!important;letter-spacing:-.025em}
+body.hrl h1{line-height:1.04}
+body.hrl :focus-visible{outline:3px solid var(--lg-red);outline-offset:3px}
+.hrl-slogan{font-weight:700!important;letter-spacing:.01em}
+
+/* ---------- the logo: no plate on light grounds; plate kept in dark mode ---------- */
+.hrl-logo-plate{background:transparent;box-shadow:none;padding:0;border-radius:0}
+@media(prefers-color-scheme:dark){
+  .hrl-logo-plate{background:#FFFFFF;border-radius:10px;padding:5px 10px;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+}
+
+/* ---------- shared footer: light ground where the logo sits ---------- */
+body.hrl footer.hrl-footer{background:var(--lg-paper);color:var(--lg-ink-2);border-top:4px solid var(--lg-red)}
+footer.hrl-footer a{color:var(--lg-ink)}
+footer.hrl-footer a:hover{color:var(--lg-red)}
+.hrl-f-tag{color:var(--lg-ink-2)!important}
+.hrl-f-tag .sep,.hrl-tagline .sep,.hrl-lockup-tag .sep{color:var(--lg-red)!important}
+.hrl-f-note{border-top-color:var(--lg-line)!important;color:var(--lg-ink-3)!important}
+.hrl-f-legal{color:var(--lg-ink-3)!important}
+
+/* ---------- privacy and terms: light bar with the logo ---------- */
+.hrl-docbar{background:var(--lg-paper);border-bottom:1px solid var(--lg-line);box-shadow:inset 0 -3px 0 var(--lg-black)}
+@media(prefers-color-scheme:dark){.hrl-docbar{box-shadow:inset 0 -3px 0 var(--lg-red)}}
+body.hrl-doc{--red:var(--lg-red);--ink:var(--lg-ink);--mute:var(--lg-ink-2);--rule:var(--lg-line);--bg:var(--lg-paper);--panel:var(--lg-paper-2)}
+body.hrl-doc .tab{background:var(--lg-black);color:#fff;border-radius:6px}
+@media(prefers-color-scheme:dark){body.hrl-doc .tab{background:var(--lg-red);color:#1A0405}}
+
+/* =====================================================================
+   HOME
+   ===================================================================== */
+body.hrl-home{
+  --bg:var(--lg-paper-2); --surface:var(--lg-paper); --card:var(--lg-paper); --line:var(--lg-line);
+  --ink:var(--lg-ink); --mut:var(--lg-ink-2); --primary:var(--lg-red); --primary-hover:var(--lg-red-deep);
+  --primary-fg:#fff; --ring:rgba(200,16,26,.18); --rad:var(--lg-radius); --shadow:var(--lg-shadow);
+  --shadow-lg:0 2px 4px rgba(10,10,10,.06),0 18px 40px -18px rgba(10,10,10,.28);
+  --green:var(--lg-green); --green-soft:var(--lg-green-tint); --red:var(--lg-red); --red-soft:var(--lg-red-tint);
+  background:var(--lg-paper-2);color:var(--lg-ink)
+}
+@media(prefers-color-scheme:dark){body.hrl-home{--primary-fg:#1A0405;--ring:rgba(255,107,112,.22)}}
+/* header: always solid and light, so the logo sits on white */
+body.hrl-home nav,body.hrl-home nav.solid{background:rgba(255,255,255,.96);color:var(--lg-ink);border-bottom:1px solid var(--lg-line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+@media(prefers-color-scheme:dark){body.hrl-home nav,body.hrl-home nav.solid{background:rgba(14,15,15,.96)}}
+body.hrl-home .links{color:var(--lg-ink-2)}
+body.hrl-home .links a:hover,body.hrl-home .links a[aria-current]{color:var(--lg-ink)}
+body.hrl-home .links a[aria-current]:after{background:var(--lg-red)}
+body.hrl-home .hrl-lockup-tag{color:var(--lg-ink-2)}
+body.hrl-home .hrl-menu{color:var(--lg-ink);border-color:var(--lg-line-2)}
+@media(max-width:1240px){
+  body.hrl-home nav.open,body.hrl-home nav.open .links{background:var(--lg-paper)}
+  body.hrl-home nav.open .links a{color:var(--lg-ink);border-bottom-color:var(--lg-line)}
+}
+/* hero: light, the trace in red, black type */
+body.hrl-home .hero{background:var(--lg-paper);color:var(--lg-ink)}
+body.hrl-home .hero:before{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:linear-gradient(90deg,var(--lg-black) 0 60%,var(--lg-red) 60% 82%,var(--lg-green) 82%)}
+body.hrl-home .blob{display:none}
+body.hrl-home .gridbg{background-image:linear-gradient(rgba(10,10,10,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(10,10,10,.045) 1px,transparent 1px)}
+@media(prefers-color-scheme:dark){body.hrl-home .gridbg{background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px)}}
+body.hrl-home .hero h1{color:var(--lg-ink)}
+body.hrl-home .hrl-tagline{color:var(--lg-green)}
+body.hrl-home .hero p.sub{color:var(--lg-ink-2)}
+body.hrl-home .pill{background:var(--lg-paper-2);border-color:var(--lg-line);color:var(--lg-ink)}
+body.hrl-home .pill b{background:var(--lg-red);color:#fff}
+@media(prefers-color-scheme:dark){body.hrl-home .pill b{color:#1A0405}}
+body.hrl-home .slogan{color:var(--lg-ink-2)}
+body.hrl-home .slogan i{background:var(--lg-black);box-shadow:none}
+body.hrl-home .slogan i.red{background:var(--lg-red)}
+body.hrl-home .slogan i.white{background:var(--lg-green)}
+@media(prefers-color-scheme:dark){body.hrl-home .slogan i{background:var(--lg-ink)}}
+body.hrl-home .ghost{border-color:var(--lg-ink);color:var(--lg-ink)}
+body.hrl-home .ghost:hover{border-color:var(--lg-red);color:var(--lg-red)}
+body.hrl-home .cta{background:var(--lg-red);color:#fff;box-shadow:0 8px 20px -8px rgba(200,16,26,.55);border-radius:12px}
+body.hrl-home .cta:hover{background:var(--lg-red-deep);color:#fff}
+@media(prefers-color-scheme:dark){body.hrl-home .cta,body.hrl-home .cta:hover{color:#1A0405}}
+body.hrl-home .btns .ghost{border-radius:12px}
+/* spotlights stay as black panels: the logo's black, with the red edge */
+body.hrl-home .spot,body.hrl-home .spot.nx{background:var(--lg-black);border:1px solid #1E1E1E;border-left:7px solid var(--lg-red);border-radius:20px;box-shadow:var(--shadow-lg)}
+body.hrl-home .spot.nx{border-left-color:#00A884}
+@media(prefers-color-scheme:dark){body.hrl-home .spot,body.hrl-home .spot.nx{background:#050505;border-color:#262626}}
+body.hrl-home .spot .ghost,body.hrl-home .nx .ghost{border-color:rgba(255,255,255,.55);color:#fff}
+body.hrl-home .spot .ghost:hover{border-color:#fff;color:#fff}
+body.hrl-home .spot .cta{color:#fff}
+@media(prefers-color-scheme:dark){body.hrl-home .spot .cta,body.hrl-home .spot .cta:hover{color:#1A0405}}
+/* sections, cards and labels */
+body.hrl-home section.alt{background:var(--lg-paper)}
+body.hrl-home .hrl-pillar{border-radius:var(--lg-radius)}
+body.hrl-home .hrl-pillar:before{background:var(--lg-black)}
+body.hrl-home .hrl-pillar:nth-child(2):before{background:var(--lg-red)}
+body.hrl-home .hrl-pillar:nth-child(3):before{background:var(--lg-green)}
+@media(prefers-color-scheme:dark){body.hrl-home .hrl-pillar:before{background:var(--lg-ink)}}
+body.hrl-home .hrl-pi{background:var(--lg-paper-2);border:1px solid var(--lg-line)}
+body.hrl-home .hrl-pi svg{stroke:var(--lg-ink)}
+body.hrl-home .eyebrow,body.hrl-home .hrl-sub{color:var(--lg-red)}
+body.hrl-home .eyebrow:before,body.hrl-home .hrl-sub:before{background:var(--lg-black)}
+@media(prefers-color-scheme:dark){body.hrl-home .eyebrow:before,body.hrl-home .hrl-sub:before{background:var(--lg-ink)}}
+body.hrl-home .card,body.hrl-home .r,body.hrl-home .step,body.hrl-home .stat,body.hrl-home .hrl-pub,body.hrl-home .hrl-legal,body.hrl-home form,body.hrl-home .way{border-radius:var(--lg-radius)}
+body.hrl-home .card{--c:var(--lg-black);--c-ink:#fff}
+body.hrl-home .card[data-k^="research"]{--c:var(--lg-red);--c-ink:#fff}
+body.hrl-home .card[data-k^="education"]{--c:var(--lg-green);--c-ink:#fff}
+@media(prefers-color-scheme:dark){
+  body.hrl-home .card{--c:#F2F2F2;--c-ink:#0A0A0A}
+  body.hrl-home .card[data-k^="research"]{--c:var(--lg-red);--c-ink:#1A0405}
+  body.hrl-home .card[data-k^="education"]{--c:var(--lg-green);--c-ink:#06210D}
+}
+body.hrl-home .ic{border-radius:12px}
+body.hrl-home .ic.ic-logo{background:#FFFFFF;padding:4px;border:1px solid var(--lg-line);box-shadow:none}
+body.hrl-home .ic.ic-logo img{display:block;width:100%;height:100%;object-fit:contain;border-radius:9px}
+body.hrl-home .filters button{border-radius:10px}
+body.hrl-home .filters button.on,body.hrl-home .filters button:hover{background:var(--lg-black);border-color:var(--lg-black);color:#fff}
+@media(prefers-color-scheme:dark){body.hrl-home .filters button.on,body.hrl-home .filters button:hover{background:var(--lg-ink);border-color:var(--lg-ink);color:#0A0A0A}}
+body.hrl-home .s-live{background:var(--lg-green-tint);color:var(--lg-green)}
+body.hrl-home .s-dev{background:var(--lg-paper-2);color:var(--lg-ink);border:1px solid var(--lg-line)}
+body.hrl-home .s-idea{background:var(--lg-red-tint);color:var(--lg-red-deep)}
+body.hrl-home .spot .s-live{background:rgba(95,203,122,.16);color:#8FE0A3}
+body.hrl-home .nx .s-dev{background:rgba(255,255,255,.12);color:#E6E6E6;border:0}
+body.hrl-home .r .n{color:var(--lg-red)}
+body.hrl-home .step.now{border-color:var(--lg-red);box-shadow:0 0 0 3px var(--ring),var(--shadow)}
+body.hrl-home .step.now .when{color:var(--lg-red)}
+body.hrl-home .chip{background:var(--lg-paper-2);color:var(--lg-ink);border:1px solid var(--lg-line)}
+body.hrl-home .quote{border-left-color:var(--lg-red);background:var(--lg-paper-2)}
+body.hrl-home .portrait .tag{border-left-color:var(--lg-red)}
+body.hrl-home .way{--c:var(--lg-black);--c-ink:#fff}
+body.hrl-home .way.k2{--c:var(--lg-green)}
+body.hrl-home .way.k3{--c:var(--lg-red)}
+@media(prefers-color-scheme:dark){body.hrl-home .way{--c:#F2F2F2;--c-ink:#0A0A0A}body.hrl-home .way.k2{--c:var(--lg-green);--c-ink:#06210D}body.hrl-home .way.k3{--c:var(--lg-red);--c-ink:#1A0405}}
+body.hrl-home input,body.hrl-home select,body.hrl-home textarea{border-radius:10px;background:var(--lg-paper)}
+body.hrl-home .hrl-intro{border-radius:var(--lg-radius);background:#fff}
+
+/* =====================================================================
+   APP PAGES (Neo Axis, NutriAxis, Logger): light pages in light mode;
+   their dark design, with the lab's red, in dark mode. Each keeps its
+   own accent colour for its labels.
+   ===================================================================== */
+body.hrl-product{--acc:#0B6B1E;--acc-tint:#E8F2EA}
+body.hrl-product.app-nutri{--acc:#00508F;--acc-tint:#E6EFF7}
+body.hrl-product.app-logger{--acc:#0B6B1E;--acc-tint:#E8F2EA}
+body.hrl-product .cta{background:var(--lg-red);color:#fff;border-radius:12px}
+body.hrl-product .cta:hover{background:var(--lg-red-deep);color:#fff}
+@media(prefers-color-scheme:dark){body.hrl-product .cta,body.hrl-product .cta:hover{color:#1A0405}}
+body.hrl-product .ghost{border-radius:12px}
+body.hrl-product .nl a,body.hrl-product nav .cta,body.hrl-product .brand,body.hrl-product .brand small{white-space:nowrap}
+body.hrl-product nav .cta{padding:10px 18px}
+@media(max-width:1240px){body.hrl-product.app-nutri .nl{display:none}}
+body.hrl-product .hrl-app-lockup{display:block;width:min(100%,380px);height:auto;background:#fff;border-radius:14px;padding:10px 14px;margin-bottom:18px;border:1px solid var(--lg-line)}
+@media(prefers-color-scheme:light){
+  body.hrl-product{--bg:#FFFFFF;--panel:#F5F5F4;--card:#FFFFFF;--line:#E3E3E1;--ink:#0A0A0A;--mut:#4A4A4A;--teal:var(--acc);--red:var(--lg-red)}
+  body.hrl-product nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  body.hrl-product .brand{color:#0A0A0A}
+  body.hrl-product .brand small{color:var(--lg-green)}
+  body.hrl-product .nl{color:#4A4A4A}
+  body.hrl-product .nl a:hover{color:var(--lg-red)}
+  body.hrl-product .ghost{border-color:#0A0A0A;color:#0A0A0A}
+  body.hrl-product .ghost:hover{border-color:var(--lg-red);color:var(--lg-red)}
+  body.hrl-product .hero{background:#FFFFFF;border-bottom:6px solid #0A0A0A}
+  body.hrl-product .hico{box-shadow:0 1px 2px rgba(10,10,10,.08),0 12px 28px -14px rgba(10,10,10,.35);border:1px solid var(--line)}
+  body.hrl-product .badge{background:var(--acc-tint);color:var(--acc);border-color:transparent}
+  body.hrl-product .badge.w{background:#EFEFEF;color:#1A1A1A;border-color:transparent}
+  body.hrl-product .tag{color:var(--acc)}
+  body.hrl-product .kick{color:var(--lg-red)}
+  body.hrl-product .stat b{color:var(--acc)}
+  body.hrl-product .frame{box-shadow:0 18px 40px -18px rgba(10,10,10,.4)}
+  body.hrl-product .phones img{box-shadow:0 18px 40px -16px rgba(10,10,10,.45)}
+  body.hrl-product .gal figure:hover{border-color:var(--lg-red)}
+  body.hrl-product .f,body.hrl-product .h,body.hrl-product .stat,body.hrl-product .gal figure,body.hrl-product .blk,body.hrl-product .v{box-shadow:var(--lg-shadow)}
+  body.hrl-product .v{background:#FFFFFF}
+  body.hrl-product .blk .num{color:#0A0A0A}
+  body.hrl-product .disc{color:#5A5A5A}
+  /* the request and manual panels stay black, like the logo's H */
+  body.hrl-product .free,body.hrl-product .man{background:#0A0A0A;border:1px solid #1E1E1E;border-left:7px solid var(--lg-red);color:#F2F2F2}
+  body.hrl-product .free .ghost,body.hrl-product .man .ghost{border-color:rgba(255,255,255,.55);color:#fff}
+  body.hrl-product .free .ghost:hover,body.hrl-product .man .ghost:hover{border-color:#fff;color:#fff}
+  body.hrl-product .free .pill,body.hrl-product .free .kick,body.hrl-product .man .kick{color:#8FE0A3}
+  body.hrl-product .free .sub,body.hrl-product .man p{color:#C9C9C9}
+  body.hrl-product .step:before{background:var(--lg-red)}
+}
+@media(prefers-color-scheme:dark){
+  body.hrl-product{--red:var(--lg-red)}
+  body.hrl-product .kick{color:var(--lg-red)}
+}
