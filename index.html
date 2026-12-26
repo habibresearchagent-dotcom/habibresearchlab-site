@@ -374,6 +374,7 @@ footer .note{color:#8fa39b}
       <div class="meta"><span class="kind">Windows · research software</span><span class="status s-dev">In development · demo on request</span></div></article>
     <article class="card rv" data-k="research"><div class="ic ic-logo"><img src="brand/apps/neoref-icon-256.webp" width="256" height="256" alt="NeoRef logo" loading="lazy"></div>
       <h3>NeoRef</h3><p><b>The Neonatal Drug Reference.</b> A single-computer research workspace for neonatal pharmacology and lactation evidence: draft evidence summaries with source links, separate rights, neonatologist and pharmacist reviews, revision history and research export. Research only: no patient data, no prescribing or bedside decisions.</p>
+      <figure class="hrl-intro"><video class="hrl-intro-video" muted playsinline preload="none" controls poster="media/neoref-intro-poster.jpg" width="1280" height="720" aria-label="NeoRef: logo animation, 10 seconds"><source src="media/neoref-intro.mp4" type="video/mp4"><img src="media/neoref-intro-poster.jpg" alt="NeoRef logo"></video></figure>
       <div class="meta"><span class="kind">Desktop research workspace · v0.2.0</span><span class="status s-dev">In development · research only</span></div></article>
     <article class="card rv" data-k="clinical"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h8"/></svg></div>
       <h3>Habib NeoLab</h3><p>A neonatal calculator companion organised by system, with a HINE score interpreter and cerebral palsy prediction cut-offs by age.</p>
@@ -550,11 +551,11 @@ footer .note{color:#8fa39b}
 
 <script>document.querySelectorAll('[data-year]').forEach(function(e){var y=new Date().getFullYear();e.textContent=y>2026?y:2026;});</script>
 <script>
-(function(){var v=document.querySelector('.hrl-intro-video');if(!v)return;
+(function(){var vs=document.querySelectorAll('.hrl-intro-video');if(!vs.length)return;
 var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(still||!('IntersectionObserver' in window))return;
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){v.muted=true;var r=v.play();if(r&&r.catch)r.catch(function(){});io.disconnect();}})},{threshold:.6});
-io.observe(v);})();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var v=e.target;v.muted=true;var r=v.play();if(r&&r.catch)r.catch(function(){});io.unobserve(v);}})},{threshold:.6});
+vs.forEach(function(v){io.observe(v);});})();
 </script>
 </body>
 </html>

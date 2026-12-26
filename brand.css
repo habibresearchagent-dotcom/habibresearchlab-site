@@ -241,6 +241,8 @@ footer.hrl-footer .hrl-logo-plate img{height:44px}
 /* Intro video in About Us: muted, plays once when seen; reduced motion shows the still */
 .hrl-intro{margin:6px auto 44px;max-width:640px;padding:0;background:#fefefe;border-radius:22px;overflow:hidden;border:1px solid var(--line,rgba(0,0,0,.08));box-shadow:var(--shadow,0 10px 30px rgba(0,0,0,.12))}
 .hrl-intro video,.hrl-intro img{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#fefefe}
+/* App intro inside a home page card */
+.card .hrl-intro,body.hrl-home .card .hrl-intro{margin:18px 0 0;max-width:none;border-radius:14px;box-shadow:none}
 
 /* =====================================================================
    Logo theme (25 Dec 2026): built around the Habib Research Lab logo -
